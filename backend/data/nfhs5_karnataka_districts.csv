@@ -1,0 +1,14 @@
+district,state,population_2011,literacy_rate,female_literacy_rate,infant_mortality_rate,under5_mortality_rate,institutional_delivery_pct,full_immunization_pct,women_bmi_below_normal_pct,children_stunted_pct,children_wasted_pct,children_underweight_pct,anaemia_women_pct,anaemia_children_pct,households_with_electricity_pct,households_with_improved_drinking_water_pct,households_using_clean_fuel_pct,women_with_bank_account_pct,hdi_rank_in_state,source
+Bengaluru Urban,Karnataka,9621551,88.76,84.31,18,21,97.3,74.2,10.1,22.1,14.3,18.7,44.1,52.3,99.8,96.2,89.4,85.3,1,NFHS-5 (2019-21) District Fact Sheet
+Dakshina Kannada,Karnataka,2089649,88.62,84.76,11,14,99.1,79.8,9.8,20.3,16.1,17.9,39.2,48.7,99.6,95.8,87.6,83.1,2,NFHS-5 (2019-21) District Fact Sheet
+Udupi,Karnataka,1177908,86.24,82.61,8,11,99.3,82.1,8.9,19.1,15.2,16.3,37.8,46.2,99.7,97.1,90.2,86.7,3,NFHS-5 (2019-21) District Fact Sheet
+Kodagu,Karnataka,554519,82.61,78.21,14,18,98.2,76.3,11.2,23.4,16.8,19.2,41.3,50.1,99.1,93.4,82.1,78.9,4,NFHS-5 (2019-21) District Fact Sheet
+Mysuru,Karnataka,3001127,72.79,64.48,22,27,96.8,71.4,12.3,25.8,17.6,21.3,47.2,55.8,99.2,91.7,78.3,76.4,5,NFHS-5 (2019-21) District Fact Sheet
+Dharwad,Karnataka,1846993,80.57,74.12,25,31,94.2,68.7,13.8,28.3,19.1,23.7,49.8,58.3,98.4,88.9,71.2,72.1,12,NFHS-5 (2019-21) District Fact Sheet
+Davangere,Karnataka,1946905,75.74,68.32,28,35,92.1,65.3,15.1,31.2,20.4,26.1,52.3,61.7,97.8,86.4,64.8,68.3,18,NFHS-5 (2019-21) District Fact Sheet
+Tumkur,Karnataka,2681449,75.14,67.81,26,33,93.4,66.8,14.6,29.7,19.8,24.8,50.7,59.4,98.1,87.6,66.3,69.7,11,NFHS-5 (2019-21) District Fact Sheet
+Bellary,Karnataka,2532383,67.43,57.81,32,41,88.7,58.4,17.8,35.6,23.2,30.4,56.8,66.2,96.3,82.1,52.4,61.2,23,NFHS-5 (2019-21) District Fact Sheet
+Bidar,Karnataka,1700018,70.51,61.24,30,38,89.4,60.1,16.9,33.8,22.1,28.9,54.7,64.1,97.1,83.7,55.8,63.4,27,NFHS-5 (2019-21) District Fact Sheet
+Kalaburagi,Karnataka,2564892,64.85,54.13,35,45,86.3,54.7,19.2,38.4,25.3,33.1,59.4,69.7,95.8,79.8,46.7,57.8,28,NFHS-5 (2019-21) District Fact Sheet
+Raichur,Karnataka,1928812,59.56,48.72,38,49,83.8,51.2,20.7,41.2,27.1,35.8,62.3,72.4,94.6,77.3,41.2,54.3,29,NFHS-5 (2019-21) District Fact Sheet
+Yadgir,Karnataka,1174271,51.83,40.42,42,54,80.4,47.3,22.4,44.1,29.3,38.7,65.8,75.6,93.2,74.6,36.8,50.1,30,NFHS-5 (2019-21) District Fact Sheet

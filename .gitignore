@@ -1,0 +1,21 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.env
+backend/venv/
+backend/.venv/
+backend/pahal.db
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+.gemini/
+.idea/
+.vscode/

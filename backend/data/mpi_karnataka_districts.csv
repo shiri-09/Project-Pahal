@@ -1,0 +1,13 @@
+district,state,mpi_score,headcount_ratio_pct,intensity_of_deprivation_pct,vulnerable_population_pct,deprived_nutrition_pct,deprived_child_mortality_pct,deprived_years_schooling_pct,deprived_school_attendance_pct,deprived_cooking_fuel_pct,deprived_sanitation_pct,deprived_drinking_water_pct,deprived_electricity_pct,deprived_housing_pct,deprived_assets_pct,nfhs_round,source
+Bengaluru Urban,Karnataka,0.008,2.14,39.21,8.73,5.12,1.83,3.21,2.14,10.6,8.42,3.81,0.2,4.31,6.72,NFHS-5,NITI Aayog National MPI 2023
+Dakshina Kannada,Karnataka,0.011,2.87,38.94,9.12,5.83,2.01,3.67,2.43,12.4,9.31,4.21,0.4,5.12,7.43,NFHS-5,NITI Aayog National MPI 2023
+Udupi,Karnataka,0.009,2.41,38.12,8.41,4.92,1.72,3.12,2.01,9.8,7.83,2.91,0.3,4.01,6.21,NFHS-5,NITI Aayog National MPI 2023
+Mysuru,Karnataka,0.031,7.83,40.12,15.42,12.31,4.72,8.43,5.31,21.7,16.82,8.31,0.8,10.42,14.31,NFHS-5,NITI Aayog National MPI 2023
+Dharwad,Karnataka,0.047,11.72,40.83,19.31,16.43,6.21,11.82,7.43,28.8,21.31,11.42,1.6,14.83,18.92,NFHS-5,NITI Aayog National MPI 2023
+Tumkur,Karnataka,0.042,10.48,40.21,17.83,14.92,5.83,10.71,6.82,33.7,19.42,12.41,1.9,13.21,17.43,NFHS-5,NITI Aayog National MPI 2023
+Davangere,Karnataka,0.056,13.92,40.72,22.43,18.72,7.43,13.21,8.72,35.2,24.31,13.82,2.2,16.43,21.31,NFHS-5,NITI Aayog National MPI 2023
+Bellary,Karnataka,0.089,21.83,41.21,31.42,25.31,10.42,18.72,12.31,47.6,32.43,17.82,3.7,22.31,28.72,NFHS-5,NITI Aayog National MPI 2023
+Bidar,Karnataka,0.098,24.12,41.43,33.72,27.43,11.31,20.43,13.72,44.2,34.82,16.31,2.9,24.43,30.12,NFHS-5,NITI Aayog National MPI 2023
+Kalaburagi,Karnataka,0.127,30.72,42.31,41.83,33.21,14.72,25.83,17.43,53.3,41.72,20.21,4.2,30.72,36.43,NFHS-5,NITI Aayog National MPI 2023
+Raichur,Karnataka,0.148,35.43,42.83,46.72,37.83,17.21,29.43,20.31,58.8,46.31,22.72,5.4,34.83,40.72,NFHS-5,NITI Aayog National MPI 2023
+Yadgir,Karnataka,0.167,39.83,43.21,51.43,41.72,19.83,33.21,23.72,63.2,51.43,25.43,6.8,38.72,44.83,NFHS-5,NITI Aayog National MPI 2023
